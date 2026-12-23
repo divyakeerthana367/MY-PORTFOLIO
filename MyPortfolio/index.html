@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5eee2">
+    <meta
+      name="description"
+      content="The portfolio of Divya Keerthana, a Computer Science Engineering student exploring full stack development, machine learning, and data science."
+    >
+    <title>Divya Keerthana — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div
+      class="cinematic-intro"
+      id="cinematic-intro"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="intro-title"
+      aria-describedby="intro-description"
+      hidden
+    >
+      <div class="intro-book">
+        <div class="intro-page intro-page-left" aria-hidden="true">
+          <span class="intro-page-number">01</span>
+          <span class="intro-page-mark">✳</span>
+          <span class="intro-page-caption">A little space<br>for big ideas</span>
+        </div>
+        <div class="intro-page intro-page-right">
+          <p class="intro-kicker">THE LIBRARY LOUNGE</p>
+          <h2 id="intro-title">Divya<br>Keerthana</h2>
+          <p class="intro-description" id="intro-description">
+            A collection of things I’m learning, making, and curious about.
+          </p>
+          <span class="intro-rule" aria-hidden="true"></span>
+          <span class="intro-subjects">FULL STACK · MACHINE LEARNING · DATA SCIENCE</span>
+        </div>
+        <div class="intro-cover" aria-hidden="true">
+          <span class="intro-cover-emblem">DK</span>
+          <span class="intro-cover-name">DIVYA<br>KEERTHANA</span>
+          <span class="intro-cover-caption">A COLLECTION OF IDEAS</span>
+          <span class="intro-cover-star">✳</span>
+        </div>
+      </div>
+      <div class="intro-actions">
+        <button class="button button-light intro-enter" type="button">
+          Enter the library <span aria-hidden="true">→</span>
+        </button>
+        <button class="intro-skip" type="button">Skip intro</button>
+      </div>
+    </div>
+
+    <div class="reading-progress" aria-hidden="true">
+      <span class="reading-progress-fill"></span>
+      <span class="reading-progress-bookmark">✦</span>
+    </div>
+
+    <div class="dust-layer" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Divya Keerthana, home">
+        <span class="brand-mark" aria-hidden="true">DK</span>
+        <span class="brand-copy">
+          <strong>Divya Keerthana</strong>
+          <span>My little corner of the web</span>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a class="nav-link is-active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#shelf">My shelf</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span class="status-dot"></span> A student of ideas &amp; interfaces</p>
+          <h1 id="hero-title" tabindex="-1">A curious mind,<br>building <em>what’s next.</em></h1>
+          <p class="hero-description">
+            I’m Divya, a Computer Science Engineering student exploring full stack,
+            machine learning, and the many ways thoughtful technology can help.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              Explore my projects
+              <span aria-hidden="true">↘</span>
+            </a>
+            <a class="text-link" href="#about">A little about me <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-note">Currently learning at VIT Chennai &amp; IIT Madras</p>
+        </div>
+
+        <div class="reading-nook hero-library">
+          <div class="nook-topline">
+            <span>THE LIBRARY LOUNGE</span>
+            <span>A LITTLE SPACE FOR IDEAS</span>
+          </div>
+          <img
+            class="library-illustration"
+            src="assets/images/library-lounge.svg"
+            alt="A storybook-style library with colorful bookshelves, a cat reading in a terracotta armchair, plants, a warm lamp, and a wooden ladder."
+            fetchpriority="high"
+          >
+          <span class="lamp-glow" aria-hidden="true"></span>
+          <div class="nook-bottomline">
+            <span class="scene-note">A quiet place to get curious</span>
+            <button class="lamp-toggle" type="button" aria-pressed="false">
+              <span class="lamp-toggle-icon" aria-hidden="true">☼</span>
+              <span class="lamp-toggle-label">Turn on the reading lamp</span>
+            </button>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> Scroll to wander</a>
+      </section>
+
+      <section class="intro-strip" aria-label="Areas of interest">
+        <div class="intro-strip-inner">
+          <span>FULL STACK</span><i aria-hidden="true">✳</i>
+          <span>MACHINE LEARNING</span><i aria-hidden="true">✳</i>
+          <span>DATA SCIENCE</span><i aria-hidden="true">✳</i>
+          <span>SYSTEM DESIGN</span>
+        </div>
+      </section>
+
+      <section class="section-wrap about-section section-space" id="about" aria-labelledby="about-title">
+        <div class="section-label reveal">
+          <span>01</span>
+          <span class="label-rule"></span>
+          <span>THE READER</span>
+        </div>
+        <div class="about-grid">
+          <div class="about-heading reveal">
+            <p class="eyebrow">A few pages about me</p>
+            <h2 id="about-title">Curiosity is my <em>favourite tool.</em></h2>
+          </div>
+          <div class="about-copy reveal">
+            <p>
+              I’m a second-year BTech Computer Science Engineering student at
+              VIT Chennai, and I’m also pursuing the IIT Madras BS in Data Science
+              and Applications programme at diploma level.
+            </p>
+            <p>
+              I’m interested in full stack development, machine learning, AI and
+              data science, and system design. I enjoy exploring how these ideas
+              come together in useful, well-considered projects.
+            </p>
+            <a class="text-link" href="#shelf">Browse my learning shelf <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="quote-card reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p>Every new skill starts with a question worth following.</p>
+          <span class="quote-caption">A note from my desk</span>
+        </div>
+      </section>
+
+      <section class="section-wrap shelf-section section-space" id="shelf" aria-labelledby="shelf-title">
+        <div class="section-label reveal">
+          <span>02</span>
+          <span class="label-rule"></span>
+          <span>THE LEARNING SHELF</span>
+        </div>
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">A work in progress, always</p>
+            <h2 id="shelf-title">What I’m <em>exploring.</em></h2>
+          </div>
+          <p class="section-aside">A collection of subjects, tools, and ideas I’m learning about.</p>
+        </div>
+
+        <div class="learning-grid">
+          <article class="learning-card learning-card-rose reveal">
+            <span class="card-index">01 / BUILD</span>
+            <div class="learning-icon" aria-hidden="true">⌘</div>
+            <h3>Web &amp; Full Stack</h3>
+            <p>HTML, CSS, JavaScript, Flask, Jinja, and React.</p>
+            <span class="card-stamp">CONNECT THE DOTS</span>
+          </article>
+          <article class="learning-card learning-card-sage reveal">
+            <span class="card-index">02 / LEARN</span>
+            <div class="learning-icon" aria-hidden="true">∑</div>
+            <h3>Machine Learning</h3>
+            <p>Exploring machine learning as part of my wider AI and data science interests.</p>
+            <span class="card-stamp">FIND THE PATTERN</span>
+          </article>
+          <article class="learning-card learning-card-gold reveal">
+            <span class="card-index">03 / DISCOVER</span>
+            <div class="learning-icon" aria-hidden="true">◌</div>
+            <h3>Data Science</h3>
+            <p>Studying through the IIT Madras BS in Data Science and Applications programme.</p>
+            <span class="card-stamp">ASK BETTER QUESTIONS</span>
+          </article>
+          <article class="learning-card learning-card-lilac reveal">
+            <span class="card-index">04 / DESIGN</span>
+            <div class="learning-icon" aria-hidden="true">⌘</div>
+            <h3>Systems &amp; Design</h3>
+            <p>Interested in system design, programming, and graphic design.</p>
+            <span class="card-stamp">MAKE IT THOUGHTFUL</span>
+          </article>
+        </div>
+
+        <div class="education-panel reveal">
+          <div class="education-heading">
+            <span class="mini-icon" aria-hidden="true">✳</span>
+            <div>
+              <p class="eyebrow">Where I’m studying</p>
+              <h3>My education</h3>
+            </div>
+          </div>
+          <div class="education-entry">
+            <div>
+              <h4>VIT Chennai</h4>
+              <p>BTech CSE Core</p>
+            </div>
+            <span class="education-date">2025—2029</span>
+          </div>
+          <div class="education-entry">
+            <div>
+              <h4>IIT Madras</h4>
+              <p>BS in Data Science and Applications · Diploma level</p>
+            </div>
+            <span class="education-date">In progress</span>
+          </div>
+        </div>
+
+        <div class="skills-panel reveal">
+          <div class="skills-title">
+            <p class="eyebrow">Tools on my desk</p>
+            <h3>Skills &amp; languages</h3>
+          </div>
+          <div class="skill-group">
+            <h4>Programming</h4>
+            <ul class="tag-list">
+              <li>C</li><li>C++</li><li>Python</li><li>Java</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h4>Web development</h4>
+            <ul class="tag-list">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Flask</li><li>Jinja</li><li>React</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h4>Areas &amp; creative</h4>
+            <ul class="tag-list">
+              <li>Full Stack</li><li>Machine Learning</li><li>Data Science</li><li>Graphic Design</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section section-space" id="projects" aria-labelledby="projects-title">
+        <div class="section-wrap">
+          <div class="section-label reveal">
+            <span>03</span>
+            <span class="label-rule"></span>
+            <span>THE PROJECTS</span>
+          </div>
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Things I’ve been exploring</p>
+              <h2 id="projects-title">Pulled from <em>the shelf.</em></h2>
+            </div>
+            <p class="section-aside">A few projects, each with a question at its heart.</p>
+          </div>
+
+          <div class="project-list">
+            <article class="project-card project-autotune reveal">
+              <div class="project-cover cover-autotune" aria-hidden="true">
+                <span class="cover-label">FIELD NOTE Nº 01</span>
+                <div class="autotune-diagram">
+                  <span>MONITOR</span><i>→</i><span>PREDICT</span>
+                  <span>RECOVER</span><i>←</i><span>OPTIMIZE</span>
+                </div>
+                <span class="cover-title">Auto<br>tune</span>
+                <span class="cover-ornament">✳</span>
+              </div>
+              <div class="project-content">
+                <div class="project-meta"><span>01 / MACHINE LEARNING</span><span>FULL STACK</span></div>
+                <h3>AutoTune</h3>
+                <p class="project-subtitle">A self-optimizing web application using machine learning.</p>
+                <p class="project-description">
+                  A system that closes the loop: monitor, predict, optimize, and recover.
+                  It compares Random Forest and Logistic Regression and records before-and-after
+                  performance measurements.
+                </p>
+                <ul class="project-tags" aria-label="Technologies and features">
+                  <li>React + Vite</li><li>Node.js + Express</li><li>PostgreSQL</li><li>Python + FastAPI</li>
+                </ul>
+                <div class="project-actions">
+                  <a class="text-link" href="https://github.com/divyakeerthana76-cse/AutoTune" target="_blank" rel="noopener noreferrer">
+                    View repository <span aria-hidden="true">↗</span>
+                    <span class="visually-hidden">(opens in a new tab)</span>
+                  </a>
+                  <button class="details-toggle" type="button" aria-expanded="false" aria-controls="autotune-details">
+                    More notes <span aria-hidden="true">＋</span>
+                  </button>
+                </div>
+                <div class="project-details" id="autotune-details" hidden>
+                  <p>Also includes simulated traffic and load controls, application-level autonomous optimization, recovery logic, and an optimization event history.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-wastenot reveal">
+              <div class="project-cover cover-wastenot" aria-hidden="true">
+                <span class="cover-label">FIELD NOTE Nº 02</span>
+                <div class="food-illustration">
+                  <span class="food-plate"></span>
+                  <span class="food-leaf"></span>
+                  <span class="food-dot food-dot-one"></span>
+                  <span class="food-dot food-dot-two"></span>
+                  <span class="food-dot food-dot-three"></span>
+                </div>
+                <span class="cover-title">Waste<br>Not</span>
+                <span class="cover-ornament">↗</span>
+              </div>
+              <div class="project-content">
+                <div class="project-meta"><span>02 / CLOUD COMPUTING</span><span>FULL STACK</span></div>
+                <h3>WasteNot</h3>
+                <p class="project-subtitle">A project to help redistribute safe surplus food.</p>
+                <p class="project-description">
+                  People can publish surplus food for someone to claim or for redistribution
+                  to a registered organization in the same stored locality.
+                </p>
+                <ul class="project-tags" aria-label="Technologies and features">
+                  <li>PostgreSQL</li><li>HTML + CSS</li><li>Vanilla JavaScript</li><li>Responsive UI</li>
+                </ul>
+                <div class="project-actions">
+                  <span class="project-note">A project link wasn’t provided</span>
+                  <button class="details-toggle" type="button" aria-expanded="false" aria-controls="wastenot-details">
+                    More notes <span aria-hidden="true">＋</span>
+                  </button>
+                </div>
+                <div class="project-details" id="wastenot-details" hidden>
+                  <p>Includes registration, login and logout with bcrypt password hashing; surplus food CRUD; personal claims and organization redistribution; and an AVAILABLE → CLAIMED / REDISTRIBUTED / EXPIRED workflow. The backend enforces expiry and validation, with PostgreSQL transactions for claims, live dashboard statistics, and a food-waste-prevented metric based on completed claim quantities. REST APIs are documented for Postman, with Supabase-hosted PostgreSQL and Render deployment readiness.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-tripsplit reveal">
+              <div class="project-cover cover-tripsplit" aria-hidden="true">
+                <span class="cover-label">FIELD NOTE Nº 03</span>
+                <div class="trip-map">
+                  <span class="map-route"></span>
+                  <span class="map-pin pin-one">A</span>
+                  <span class="map-pin pin-two">B</span>
+                  <span class="map-pin pin-three">C</span>
+                </div>
+                <span class="cover-title">Trip<br>Split</span>
+                <span class="cover-ornament">✳</span>
+              </div>
+              <div class="project-content">
+                <div class="project-meta"><span>03 / WEB DEVELOPMENT</span><span>EXPENSE SPLITTING</span></div>
+                <h3>TripSplit</h3>
+                <p class="project-subtitle">A beginner-friendly trip expense splitter.</p>
+                <p class="project-description">
+                  Create trips, record shared expenses, see balances, and keep repayment
+                  history together in one responsive app.
+                </p>
+                <ul class="project-tags" aria-label="Technologies and features">
+                  <li>Python + Flask</li><li>SQLite</li><li>HTML + CSS</li><li>JavaScript</li>
+                </ul>
+                <div class="project-actions">
+                  <a class="text-link" href="https://github.com/divyakeerthana76-cse/TripSplit" target="_blank" rel="noopener noreferrer">
+                    View repository <span aria-hidden="true">↗</span>
+                    <span class="visually-hidden">(opens in a new tab)</span>
+                  </a>
+                  <button class="details-toggle" type="button" aria-expanded="false" aria-controls="tripsplit-details">
+                    More notes <span aria-hidden="true">＋</span>
+                  </button>
+                </div>
+                <div class="project-details" id="tripsplit-details" hidden>
+                  <p>Create trips and add friends, then record who paid and which friends share each expense. Supports equal and subset splits with exact paise handling; a dashboard for total expenditure, amounts paid, actual shares, and net balances; expense and repayment history; and a backtracking search for a settlement with the fewest transfers. Full or partial repayments update balances and suggested transfers.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap keepsakes-section section-space" id="keepsakes" aria-labelledby="keepsakes-title">
+        <div class="section-label reveal">
+          <span>04</span>
+          <span class="label-rule"></span>
+          <span>THE KEEPSAKES</span>
+        </div>
+        <div class="keepsakes-card reveal">
+          <div class="keepsakes-heading">
+            <p class="eyebrow">A couple of milestones</p>
+            <h2 id="keepsakes-title">Little things <em>collected.</em></h2>
+            <p>Credentials earned along the way.</p>
+          </div>
+          <ul class="achievement-list">
+            <li>
+              <span class="achievement-symbol" aria-hidden="true">✳</span>
+              <span><strong>Foundation in Data Science and Applications</strong><small>IIT Madras BS programme · Completed</small></span>
+              <span class="achievement-arrow" aria-hidden="true">↗</span>
+            </li>
+            <li>
+              <span class="achievement-symbol" aria-hidden="true">✳</span>
+              <span><strong>Pygame Certification</strong><small>Completed</small></span>
+              <span class="achievement-arrow" aria-hidden="true">↗</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="contact-section section-space" id="contact" aria-labelledby="contact-title">
+        <div class="section-wrap contact-wrap">
+          <div class="section-label reveal">
+            <span>05</span>
+            <span class="label-rule"></span>
+            <span>THE LAST PAGE</span>
+          </div>
+          <div class="contact-card reveal">
+            <div class="contact-copy">
+              <p class="eyebrow">Pull up a chair</p>
+              <h2 id="contact-title">Let’s make room for <em>a good idea.</em></h2>
+              <p>For opportunities, collaboration, or a conversation about something you’re building.</p>
+              <a class="button button-light" href="mailto:divyakeerthana76@gmail.com">
+                Send me an email <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <div class="contact-links">
+              <a href="mailto:divyakeerthana76@gmail.com">
+                <span>Email</span><strong>divyakeerthana76@gmail.com</strong><span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://github.com/divyakeerthana76-cse" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span><strong>divyakeerthana76-cse</strong><span aria-hidden="true">↗</span>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+              <a href="https://www.linkedin.com/in/divya-keerthana-9b39a53a9/" target="_blank" rel="noopener noreferrer">
+                <span>LinkedIn</span><strong>Divya Keerthana</strong><span aria-hidden="true">↗</span>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+            </div>
+            <span class="contact-decoration" aria-hidden="true">✳</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#home">DK <span>· a little corner of the web</span></a>
+      <a class="back-to-top" href="#home">Back to the beginning <span aria-hidden="true">↑</span></a>
+      <p>Made with curiosity, one page at a time.</p>
+    </footer>
+  </body>
+</html>
